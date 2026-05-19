@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fff7ed, #fef3c7);
+    color: #1f2937;
+    display: flex;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+/* HEADER */
+#name {
+    width: fit-content;
+    margin: 10px auto 20px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* SEARCH BOX */
+#search {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* BUTTONS */
+#searchByIngredients,
+#searchByMeal {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    transition: 0.3s ease;
+}
+
+#searchByIngredients:hover,
+#searchByMeal:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #15803d, #166534);
+}
+
+/* INPUT */
+#input {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    display: none;
+}
+
+/* BUTTON */
+#btn {
+    width: 100%;
+    max-width: 200px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    display: none;
+    background: #f97316;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+#btn:hover {
+    background: #ea580c;
+    transform: scale(1.05);
+}
+
+/* LIST WRAPPER */
+#listOfMeals {
+    display: none;
+    width: 100%;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 24px;
+
+    /* Modern glass effect */
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+
+    /* Better shadow */
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08),
+        0 4px 10px rgba(0, 0, 0, 0.04);
+
+    /* Soft border */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    /* Smooth animation */
+    transition: all 0.3s ease;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* 🔥 FIXED MEAL GRID */
+#mealLists {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    list-style: none;
+    padding: 20px;
+}
+
+/* CARD */
+#mealLists li {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+#mealLists li:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+#mealLists img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 3px solid #22c55e;
+}
+
+/* TITLE */
+#mealLists h5 {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    color: #111827;
+}
+
+/* RECIPE SECTION */
+#recipeOfMeals {
+    display: none;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* RECIPE CARD */
+#recipe {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* IMAGE */
+#mealImg {
+    width: 220px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+/* TITLE */
+#MealN {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: #16a34a;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* INSTRUCTIONS */
+#inst {
+    width: 90%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #search {
+        padding: 15px;
+    }
+
+    #mealImg {
+        width: 180px;
+    }
+
+    #mealLists {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 15px;
+        padding: 10px;
+    }
+}
