@@ -19,7 +19,7 @@ Users can search meals either by ingredient or by meal name and instantly get re
 
 ## 🚀 Live Demo
 
-🔗 https://gunjan-web-dev.github.io/cookmate/
+🔗 https://gunjan-web-dev.github.io/CookMate/
 
 ---
 
